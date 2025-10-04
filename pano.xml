@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour appversion="7.1.10" apprev="21009" hassounds="0" start="node1">
+  <panorama hideabout="1" id="node1">
+    <input height="3000" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" levelingpitch="0" levelbias="0.400" levelbiashidpi="1.000" overlap="1" width="3000" leveltilesize="510">
+      <level height="3000" predecode="0" width="3000" preload="0"/>
+      <level height="1500" predecode="0" width="1500" preload="0"/>
+      <level height="750" predecode="0" width="750" preload="0"/>
+      <level height="375" predecode="1" width="375" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-175.587">
+      <start projection="4" pan="0" tilt="0" fov="100"/>
+      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
+      <min pan="0" tilt="-90" fovpixel="1"/>
+      <max pan="360" tilt="90" fov="100" scaletofit="1" fovfisheye="360" fovstereographic="330"/>
+    </view>
+    <userdata altitude="131.89" title="Điểm drone 01" source="" author="" copyright="" latitude="20.094577" tags="D8" customnodeid="" info="" longitude="105.958073" heading="-175.587" comment="" nodeid="node1" description="" datetime="6/19/2025 11:21 AM"/>
+    <hotspots wordwrap="1" height="20" smoothmovement="0" width="180">
+      <label wordwrap="1" enabled="1" height="20" background="1" bordercolor="0x000000" backgroundalpha="1" border="1" borderradius="1" borderalpha="1" textalpha="1" textcolor="0x000000" width="180" backgroundcolor="0xffffff"/>
+      <polystyle handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node2}" distance="280.956" tilt="5.33" title="Điểm drone 02" pan="54.56" skinid="ht_drone" target="-108.967/0/100" description="" id="Point01"/>
+      <hotspot url="{node3}" distance="1531.48" tilt="0.12" title="Điểm drone 03" pan="-276.41" skinid="ht_drone" target="$fwd" description="" id="Point02"/>
+      <hotspot url="{node4}" distance="2080" tilt="2.98" title="Điểm drone 04" pan="-286.76" skinid="ht_drone" target="$fwd" description="" id="Point03"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" enabled="1" zoomafteroutfov="40" blendtime="1" zoomfov="40" zoomspeed="2" zoomafterinfov="140" softedge="0" zoomin="0" zoomoutpause="1" type="crossdissolve" delay="none" zoomout="0"/>
+    <animation clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedkeyboardzoom="0" invertcontrol="1" lockedwheel="0" hideabout="1" lockedmouse="0" invertwheel="0" contextvr="1" contextprojections="0" speedwheel="1" lockedkeyboard="0" rubberband="0" zoomcentercursor="1" sensitivity="8" contextfullscreen="1" simulatemass="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node2">
+    <input height="3000" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" levelingpitch="0" levelbias="0.400" levelbiashidpi="1.000" overlap="1" width="3000" leveltilesize="510">
+      <level height="3000" predecode="0" width="3000" preload="0"/>
+      <level height="1500" predecode="0" width="1500" preload="0"/>
+      <level height="750" predecode="0" width="750" preload="0"/>
+      <level height="375" predecode="1" width="375" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="-137.163">
+      <start projection="4" pan="0" tilt="0" fov="100"/>
+      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
+      <min pan="0" tilt="-90" fovpixel="1"/>
+      <max pan="360" tilt="90" fov="100" scaletofit="1" fovfisheye="360" fovstereographic="330"/>
+    </view>
+    <userdata altitude="116.39" title="Điểm drone 02" source="" author="" copyright="" latitude="20.096117" tags="D8" customnodeid="" info="" longitude="105.955940" heading="-137.163" comment="" nodeid="node2" description="" datetime="6/19/2025 11:26 AM"/>
+    <hotspots wordwrap="1" height="20" smoothmovement="0" width="180">
+      <label wordwrap="1" enabled="1" height="20" background="1" bordercolor="0x000000" backgroundalpha="1" border="1" borderradius="1" borderalpha="1" textalpha="1" textcolor="0x000000" width="180" backgroundcolor="0xffffff"/>
+      <polystyle handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node1}" distance="280.956" tilt="3.4" title="Điểm drone 01" pan="-265.81" skinid="ht_drone" target="-103.491/0/100" description="" id="Point01"/>
+      <hotspot url="{node3}" distance="1795.16" tilt="3.96" title="Điểm drone 03" pan="-246.54" skinid="ht_drone" target="-122.512/0/100" description="" id="Point02"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" enabled="1" zoomafteroutfov="40" blendtime="1" zoomfov="40" zoomspeed="2" zoomafterinfov="140" softedge="0" zoomin="0" zoomoutpause="1" type="crossdissolve" delay="none" zoomout="0"/>
+    <animation clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedkeyboardzoom="0" invertcontrol="1" lockedwheel="0" hideabout="1" lockedmouse="0" invertwheel="0" contextvr="1" contextprojections="0" speedwheel="1" lockedkeyboard="0" rubberband="0" zoomcentercursor="1" sensitivity="8" contextfullscreen="1" simulatemass="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node3">
+    <input height="3000" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" levelingpitch="0" levelbias="0.400" levelbiashidpi="1.000" overlap="1" width="3000" leveltilesize="510">
+      <level height="3000" predecode="0" width="3000" preload="0"/>
+      <level height="1500" predecode="0" width="1500" preload="0"/>
+      <level height="750" predecode="0" width="750" preload="0"/>
+      <level height="375" predecode="1" width="375" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="137.357">
+      <start projection="4" pan="0" tilt="0" fov="100"/>
+      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
+      <min pan="0" tilt="-90" fovpixel="1"/>
+      <max pan="360" tilt="90" fov="100" scaletofit="1" fovfisheye="360" fovstereographic="330"/>
+    </view>
+    <userdata altitude="155.28" title="Điểm drone 03" source="" author="" copyright="" latitude="20.090869" tags="D8" customnodeid="" info="" longitude="105.972197" heading="137.357" comment="" nodeid="node3" description="" datetime="6/19/2025 11:44 AM"/>
+    <hotspots wordwrap="1" height="20" smoothmovement="0" width="180">
+      <label wordwrap="1" enabled="1" height="20" background="1" bordercolor="0x000000" backgroundalpha="1" border="1" borderradius="1" borderalpha="1" textalpha="1" textcolor="0x000000" width="180" backgroundcolor="0xffffff"/>
+      <polystyle handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node2}" distance="1795.16" tilt="3.29" title="Điểm drone 02" pan="203" skinid="ht_drone" target="-127.552/0/100" description="" id="Point01"/>
+      <hotspot url="{node4}" distance="566.437" tilt="3.98" title="Điểm drone 04" pan="12.21" skinid="ht_drone" target="58.4696/0/100" description="" id="Point02"/>
+      <hotspot url="{node1}" distance="1531.48" tilt="3.54" title="Điểm drone 01" pan="212.15" skinid="ht_drone" target="$fwd" description="" id="Point03"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" enabled="1" zoomafteroutfov="40" blendtime="1" zoomfov="40" zoomspeed="2" zoomafterinfov="140" softedge="0" zoomin="0" zoomoutpause="1" type="crossdissolve" delay="none" zoomout="0"/>
+    <animation clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedkeyboardzoom="0" invertcontrol="1" lockedwheel="0" hideabout="1" lockedmouse="0" invertwheel="0" contextvr="1" contextprojections="0" speedwheel="1" lockedkeyboard="0" rubberband="0" zoomcentercursor="1" sensitivity="8" contextfullscreen="1" simulatemass="1" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama hideabout="1" id="node4">
+    <input height="3000" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" levelingpitch="0" levelbias="0.400" levelbiashidpi="1.000" overlap="1" width="3000" leveltilesize="510">
+      <level height="3000" predecode="0" width="3000" preload="0"/>
+      <level height="1500" predecode="0" width="1500" preload="0"/>
+      <level height="750" predecode="0" width="750" preload="0"/>
+      <level height="375" predecode="1" width="375" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="160.229">
+      <start projection="4" pan="0" tilt="0" fov="100"/>
+      <flyin projection="9" pan="0" tilt="-90" fov="170"/>
+      <min pan="0" tilt="-90" fovpixel="1"/>
+      <max pan="360" tilt="90" fov="100" scaletofit="1" fovfisheye="360" fovstereographic="330"/>
+    </view>
+    <userdata altitude="152.48" title="Điểm drone 04" source="" author="" copyright="" latitude="20.088131" tags="D8" customnodeid="" info="" longitude="105.976771" heading="160.229" comment="" nodeid="node4" description="" datetime="6/19/2025 11:47 AM"/>
+    <hotspots wordwrap="1" height="20" smoothmovement="0" width="180">
+      <label wordwrap="1" enabled="1" height="20" background="1" bordercolor="0x000000" backgroundalpha="1" border="1" borderradius="1" borderalpha="1" textalpha="1" textcolor="0x000000" width="180" backgroundcolor="0xffffff"/>
+      <polystyle handcursor="1" bordercolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff"/>
+      <hotspot url="{node3}" distance="566.437" tilt="3.68" title="Điểm drone 03" pan="216.27" skinid="ht_drone" target="71.0275/0/100" description="" id="Point01"/>
+      <hotspot url="{node1}" distance="2080" tilt="5.13" title="Điểm drone 01" pan="230.88" skinid="ht_drone" target="$fwd" description="" id="Point02"/>
+    </hotspots>
+    <media/>
+    <transition blendcolor="0x000000" enabled="1" zoomafteroutfov="40" blendtime="1" zoomfov="40" zoomspeed="2" zoomafterinfov="140" softedge="0" zoomin="0" zoomoutpause="1" type="crossdissolve" delay="none" zoomout="0"/>
+    <animation clipsrandom="0" useinautorotation="0" syncanimationwithvideo="0" animsequence="Animation01"/>
+    <control lockedkeyboardzoom="0" invertcontrol="1" lockedwheel="0" hideabout="1" lockedmouse="0" invertwheel="0" contextvr="1" contextprojections="0" speedwheel="1" lockedkeyboard="0" rubberband="0" zoomcentercursor="1" sensitivity="8" contextfullscreen="1" simulatemass="1" dblclickfullscreen="0"/>
+  </panorama>
+  <masternode>
+    <userdata title="" comment="" author="" copyright="" description="" tags=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+  <map mapstyle="streets" mapmaxzoom="18" mapprovider="custom" title="" index="0" googlecustomstylecode="" id="Map01" type="web" mapurltemplate="http://mt0.google.com/vt/lyrs=s&amp;hl=vi&amp;x={x}&amp;y={y}&amp;z={z}"/>
+</tour>
